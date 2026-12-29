@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-28 21:30",
-  "readiness": 79,
-  "sleep": 74,
+  "updated": "2026-12-29 18:50",
+  "readiness": 90,
+  "sleep": 94,
   "hrv": null,
   "rhr": null,
-  "activeCal": 306,
-  "totalCal": 2644,
-  "steps": 5790,
+  "activeCal": 136,
+  "totalCal": 1638,
+  "steps": 3635,
   "lastRide": null
 }
